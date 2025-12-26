@@ -1,0 +1,5 @@
+{
+  "name": "Puppeteer Debugger Studio",
+  "description": "A specialized IDE-like environment for creating, debugging, and optimizing Puppeteer automated tests with AI assistance.",
+  "requestFramePermissions": []
+}
